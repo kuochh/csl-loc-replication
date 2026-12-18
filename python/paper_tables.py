@@ -333,7 +333,7 @@ for y in Y9L:
 tex_table("t_pvalues", "$p$-values under three inference procedures", "tab:pvalues",
           ["", "Coefficient", "Province $\\times$ birth year (718 clusters)", "Province (25 clusters)", "Province, wild bootstrap"], rows,
           "Main specification; coefficients as in Tables~\\ref{tab:first} and \\ref{tab:main}. The three columns differ only in how the $p$-value is "
-          "computed. The first is the common practice for this kind of design; the third is the method used in this paper.", align="lcccc")
+          "computed. The first clusters by the cells in which exposure varies; the third is the method used in this paper.", align="lcccc")
 n05 = lambda c: sum(1 for y in Y9L if float(x44f.loc[y][c]) < 0.05)
 mk("NsigPB", str(n05("p_pb"))); mk("NsigProv", str(n05("p_prov"))); mk("NsigWild", str(n05("wp_prov")))
 mk("GEff", f"{float(x44e.gstar0.min()):.0f}")
