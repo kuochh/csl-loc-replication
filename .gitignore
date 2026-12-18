@@ -1,0 +1,8 @@
+# microdata and derived individual-level files are not distributed (see README, "Data availability")
+/raw
+/data/
+# logs and test-run output
+/log/
+/output/quick/
+.DS_Store
+__pycache__/
