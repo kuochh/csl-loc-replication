@@ -177,3 +177,7 @@ in `output/` contains individual-level records. Everything individual-level stay
 ## Contact
 
 Chia-Hung Kuo, kuo.chiahung@icloud.com, https://kuochh.github.io
+
+## Status
+
+This project is complete and archived (December 2026). No further updates are planned.
